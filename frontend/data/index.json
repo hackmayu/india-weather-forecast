@@ -1,0 +1,32 @@
+{
+ "format": 1,
+ "generated_at_utc": "2026-12-19T02:59:47Z",
+ "scheduled_refresh": true,
+ "refresh_minutes": 30,
+ "runs": [
+  {
+   "run_id": "2026121818",
+   "issue_time_utc": "2026-12-18T18:00:00Z",
+   "published_at_utc": "2026-12-19T00:27:00Z",
+   "max_step_h": 90
+  },
+  {
+   "run_id": "2026121812",
+   "issue_time_utc": "2026-12-18T12:00:00Z",
+   "published_at_utc": "2026-12-18T19:34:00Z",
+   "max_step_h": 144
+  }
+ ],
+ "probability": [
+  {
+   "run_id": "2026121812",
+   "issue_time_utc": "2026-12-18T12:00:00Z",
+   "published_at_utc": "2026-12-18T20:01:00Z"
+  },
+  {
+   "run_id": "2026121800",
+   "issue_time_utc": "2026-12-18T00:00:00Z",
+   "published_at_utc": "2026-12-18T08:01:00Z"
+  }
+ ]
+}
